@@ -1,0 +1,23 @@
+# Build intermediates
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+*~
+.DS_Store
+Thumbs.db
+
+# Local output folders
+build/
+out/
+
+# Keep the checked-in release executable:
+!TopHardwareMonitor.exe
